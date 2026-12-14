@@ -1,4 +1,4 @@
-# AFI Plan Achievement & Completion Forecast Analytics — PT Modern Jaya Konstruksi
+# AFI Plan Achievement & Completion Forecast Analytics PT Modern Jaya Konstruksi
 
 **Power BI plan achievement and velocity-based completion forecast for six industrial
 plant work packages: when will each package actually finish?**
